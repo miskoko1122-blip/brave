@@ -1,0 +1,16 @@
+# build output
+release/
+app/lib/
+ui/node_modules/
+ui/dist/
+
+# local settings / logs (created at runtime, not part of the source)
+BraveOpacity.config.txt
+*.log
+
+# editor / OS cruft
+.vs/
+.vscode/
+*.user
+Thumbs.db
+.DS_Store
